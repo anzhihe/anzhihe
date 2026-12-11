@@ -47,11 +47,11 @@
 #### 👉 [Recent Blog](https://chegva.com)
 
 
+- [Claude工程负责人：你把AI用的太小了 - 2026-12-11](https://chegva.com/6847.html)
 - [周易雅说卦序歌 - 2026-12-01](https://chegva.com/6778.html)
 - [Mac登录密码输入无反应 - 2026-11-17](https://chegva.com/6832.html)
 - [Github 上传文件超过100M时报错处理 - 2026-11-11](https://chegva.com/6829.html)
 - [Android手机移动网络禁用IPv6 - 2026-10-27](https://chegva.com/6825.html)
-- [《庄子》内七篇完整解读 - 2026-10-11](https://chegva.com/6821.html)
 </td>
 </tr>
 </table>
