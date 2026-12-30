@@ -47,11 +47,11 @@
 #### 👉 [Recent Blog](https://chegva.com)
 
 
+- [伏吟2026 - 2026-12-30](https://chegva.com/6861.html)
 - [罗隐三十首经典诗词 - 2026-12-24](https://chegva.com/6854.html)
 - [Linux命令行安装DM8客户端 - 2026-12-16](https://chegva.com/6834.html)
 - [Claude工程负责人：你把AI用的太小了 - 2026-12-11](https://chegva.com/6847.html)
 - [周易雅说卦序歌 - 2026-12-01](https://chegva.com/6778.html)
-- [Mac登录密码输入无反应 - 2026-11-17](https://chegva.com/6832.html)
 </td>
 </tr>
 </table>
